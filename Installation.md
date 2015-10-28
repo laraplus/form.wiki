@@ -1,6 +1,4 @@
-# Installation
-
-To install the laraplus/form package, simply require it through composer:
+To install the Laraplus form package, simply require it through composer:
 
 ```
 composer require laraplus/form
