@@ -26,7 +26,7 @@ If you wish to build forms directly in your views, you need to register the ``Fo
 ]
 ```
 
-If you wish to override the package's configuration, you need to copy the configuration file into your project. You can do that by running:
+To override the package's configuration, you need to copy the configuration file into your project. You can do that by running:
 
 ```
 php artisan vendor:publish --provider="Laraplus\Form\FormServiceProvider"
